@@ -1,0 +1,21 @@
+schema_version = "1.0.0"
+
+id = "motion_mender"
+version = "1.0.0"
+name = "Motion Mender"
+tagline = "Find and fix broken character animation, with an AI helper"
+maintainer = "Shahed Iqbal"
+type = "add-on"
+website = "https://github.com/shahediqbal13/motion-mender"
+tags = ["Animation"]
+
+blender_version_min = "5.0.0"
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 Shahed Iqbal"]
+
+[permissions]
+files = "Reads your characters and saves fixes in your work folder"
+network = "Only the optional AI chat, through Claude Code or Codex"
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "*.pyc", ".DS_Store"]
